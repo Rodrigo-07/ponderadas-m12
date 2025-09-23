@@ -1,0 +1,25 @@
+NAME          REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+php-app-hpa   Deployment/php-app   cpu: 1%/50%   2         5         2          66s
+30s - HPA status:
+NAME          REFERENCE            TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+php-app-hpa   Deployment/php-app   cpu: 250%/50%   2         5         2          96s
+60s - HPA status:
+NAME          REFERENCE            TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+php-app-hpa   Deployment/php-app   cpu: 103%/50%   2         5         5          2m6s
+90s - HPA status:
+NAME          REFERENCE            TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+php-app-hpa   Deployment/php-app   cpu: 101%/50%   2         5         5          2m36s
+120s - HPA status:
+NAME          REFERENCE            TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+php-app-hpa   Deployment/php-app   cpu: 101%/50%   2         5         5          3m6s
+Load stopped. Monitoring scale down...
+1min after - HPA status:
+NAME          REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+php-app-hpa   Deployment/php-app   cpu: 1%/50%   2         5         5          4m7s
+2min after - HPA status:
+NAME          REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+php-app-hpa   Deployment/php-app   cpu: 1%/50%   2         5         2          5m7s
+3min after - HPA status:
+NAME          REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+php-app-hpa   Deployment/php-app   cpu: 1%/50%   2         5         2          6m7s
+Test complete!
